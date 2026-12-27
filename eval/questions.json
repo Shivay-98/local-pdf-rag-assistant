@@ -1,0 +1,202 @@
+[
+  {
+    "id": "E01",
+    "category": "easy",
+    "question": "What is the total number of credits proposed for the four-year B.Tech AI&DS program?",
+    "expected_answer": "163 credits.",
+    "expected_page": [15, 5],
+    "expected_keywords": ["163"]
+  },
+  {
+    "id": "E02",
+    "category": "easy",
+    "question": "What are the course code, semester, L-T-P breakup, and credits for Operating Systems?",
+    "expected_answer": "PC304, offered in Semester VI, L-T-P 3-0-2, carrying 4 credits.",
+    "expected_page": [18, 27, 114],
+    "expected_keywords": ["pc304", "vi", "4", "3", "2"]
+  },
+  {
+    "id": "E03",
+    "category": "easy",
+    "question": "According to the Definition of Credit, how many credits are awarded for 1 hour of Lecture (L) per week and 1 hour of Practical (P) per week?",
+    "expected_answer": "1 hour Lecture (L) per week equals 1 credit, and 1 hour Practical (P) per week equals 0.5 credit (2 hours Practical equals 1 credit).",
+    "expected_page": [15],
+    "expected_keywords": ["1", "0.5", "lecture", "practical"]
+  },
+  {
+    "id": "E04",
+    "category": "easy",
+    "question": "What is the course title, semester, L-T-P, and credit count for course code PC208?",
+    "expected_answer": "Machine Learning, Semester IV, L-T-P 3-0-0, 3 credits.",
+    "expected_page": [18, 26, 95],
+    "expected_keywords": ["machine learning", "iv", "3"]
+  },
+  {
+    "id": "E05",
+    "category": "easy",
+    "question": "Which three Audit Courses are listed in the curriculum, in which semesters are they offered, and how many credits do they carry?",
+    "expected_answer": "AU101 Sports and Yoga (Semester I), AU202 Environmental Science (Semester IV), and AU301 Indian Constitution (Semester V), each carrying 0 credits.",
+    "expected_page": [20],
+    "expected_keywords": ["au101", "sports and yoga", "au202", "environmental science", "au301", "indian constitution", "0"]
+  },
+  {
+    "id": "E06",
+    "category": "easy",
+    "question": "For Theory courses in the Evaluation Scheme, what is the weightage of Internal Assessment versus End Semester Exam, and what is the minimum passing percentage?",
+    "expected_answer": "Theory courses have 40% internal assessment and 60% end-semester exam weightage, and students must obtain at least 40% marks individually in both.",
+    "expected_page": [21],
+    "expected_keywords": ["40%", "60%", "internal", "end semester"]
+  },
+  {
+    "id": "E07",
+    "category": "easy",
+    "question": "In the Mapping of Marks to Grades table, what grade corresponds to marks 81-90, and what does grade FR mean?",
+    "expected_answer": "Marks 81-90 map to AB/A. FR means Fail due to shortage of attendance requiring the student to repeat the course.",
+    "expected_page": [21],
+    "expected_keywords": ["ab/a", "fr", "attendance", "repeat"]
+  },
+  {
+    "id": "E08",
+    "category": "easy",
+    "question": "Who are the two members of the Committee for Model Curriculum and which institutes do they direct?",
+    "expected_answer": "Prof. Rajat Moona (Director, IIT Bhilai) and Prof. Uday B. Desai (Director, IIT Hyderabad).",
+    "expected_page": [9],
+    "expected_keywords": ["rajat moona", "bhilai", "uday b. desai", "hyderabad"]
+  },
+  {
+    "id": "E09",
+    "category": "easy",
+    "question": "What is the duration, timing between semesters, and credit value of EEC301 Summer Internship - I?",
+    "expected_answer": "3 to 4 weeks during the summer break between Semester IV and Semester V, carrying 1.5 credits.",
+    "expected_page": [110, 19, 26],
+    "expected_keywords": ["3 to 4", "iv", "v", "1.5"]
+  },
+  {
+    "id": "E10",
+    "category": "easy",
+    "question": "What are the total credits and total weekly hours listed for Semester III?",
+    "expected_answer": "27.5 credits and 31 weekly hours (L: 23, T: 1, P: 7).",
+    "expected_page": [25],
+    "expected_keywords": ["27.5", "31", "23", "7"]
+  },
+  {
+    "id": "H01",
+    "category": "hard",
+    "question": "Compare the internal versus end-semester assessment weightage for Theory courses, Practical courses, and what HS202 Engineering Economics specifies on its syllabus page.",
+    "expected_answer": "Theory courses use 40% internal / 60% end-semester; Practical courses use 60% internal / 40% end-semester (PDF p. 21). In contrast, HS202 Engineering Economics specifies Continuous Assessment (C.A.) = 25 and End Semester Assessment (E.S.A.) = 75 (PDF p. 98).",
+    "expected_page": [21, 98],
+    "expected_keywords": ["40%", "60%", "25", "75", "hs202"]
+  },
+  {
+    "id": "H02",
+    "category": "hard",
+    "question": "List all five EEC courses (Project work, Seminar, and Internship) with their codes, semesters, and credits, and note any credit discrepancy for EEC402 Project II between the summary tables and its syllabus page.",
+    "expected_answer": "EEC202 Independent Project (Sem III, 1.5), EEC301 Summer Internship-I (Sem V, 1.5), EEC401 Project-I (Sem VII, 3), EEC403 Summer Internship-II (Sem VII, 3), EEC402 Project-II (Sem VIII, 7 in summary tables on pp. 19 & 27, totaling 16, whereas its detailed syllabus on p. 125 lists 7.5 credits).",
+    "expected_page": [19, 27, 125],
+    "expected_keywords": ["eec202", "eec301", "eec401", "eec403", "eec402", "7.5", "16"]
+  },
+  {
+    "id": "H03",
+    "category": "hard",
+    "question": "Compare the pre-requisites listed for each of the five Physics-I (BS101) course content options.",
+    "expected_answer": "Electromagnetic Theory: Mathematics course with vector calculus (p. 31); Introduction to Mechanics: High School Education (p. 33); Quantum Mechanics for Engineers: Mathematics Course on Differential equations & linear algebra (p. 35); Astronomy & Astrophysics: none specified/blank (p. 36); Oscillations, Waves and Optics: Mathematics Course on Differential equations (p. 37).",
+    "expected_page": [31, 33, 35, 36, 37],
+    "expected_keywords": ["vector calculus", "high school", "differential equations", "linear algebra"]
+  },
+  {
+    "id": "H04",
+    "category": "hard",
+    "question": "Compare the elective pool restrictions for Professional Electives III and IV in Semester VII with Professional Electives V and VI in Semester VIII.",
+    "expected_answer": "In both semesters each elective is 3 credits (L:3, T:0, P:0). PE-III (Sem VII) and PE-V (Sem VIII) must be chosen from Computer Vision and Image Processing / Natural Language Processing / Speech Processing; PE-IV (Sem VII) and PE-VI (Sem VIII) must be chosen from Genetic Algorithms / Hidden Markov Models / Artificial Neural Networks / Support Vector Machines.",
+    "expected_page": [27, 121, 125],
+    "expected_keywords": ["natural language processing", "speech processing", "genetic algorithms", "hidden markov", "artificial neural networks", "support vector"]
+  },
+  {
+    "id": "H05",
+    "category": "hard",
+    "question": "Contrast the core topics, tools/metrics, and textbooks of the Professional Electives Natural Language Processing and Speech Processing in Appendix I.",
+    "expected_answer": "NLP (pp. 130-131) covers tokenization, n-grams, TF-IDF, word vectors, POS tagging, NER, sentiment analysis, topic modeling, stylometry, machine translation, multilingual QA, and CLIR using NLTK; textbooks include Jurafsky & Martin, Eisenstein, and Rao & McMahan. Speech Processing (pp. 131-132) covers articulation, word boundary detection, MFCC, noisy channel model, WER, HMMs, finite state transducers, TTS, emotion detection, and spoken dialog systems; textbook is Jurafsky & Martin (with papers by Gales & Young, Hinton et al., Tacotron).",
+    "expected_page": [130, 131, 132],
+    "expected_keywords": ["tf-idf", "nltk", "mfcc", "word error rate", "hmm", "jurafsky"]
+  },
+  {
+    "id": "H06",
+    "category": "hard",
+    "question": "Compare BS201 Mathematics-III (Probability and Statistics) and PC204 Statistical Analysis and Computing in terms of semester, credits, L-T-P structure, and software tools or labs.",
+    "expected_answer": "BS201 is in Semester III; the Semester III table (p. 25) lists 4 credits (L:3, T:1, P:0), while the detailed syllabus (p. 76) lists 3 credits (L:3, T:0, P:0), with theory-only content and no lab tools. PC204 is in Semester IV with 4 credits (L:3, T:0, P:2) and includes practical computing labs using R, Python, and MATLAB.",
+    "expected_page": [25, 76, 93],
+    "expected_keywords": ["bs201", "pc204", "matlab", "python", "iii", "iv"]
+  },
+  {
+    "id": "H07",
+    "category": "hard",
+    "question": "Synthesize all mandatory visits, workshops, expert lectures, and induction requirements specified across the general course structure.",
+    "expected_answer": "A 3-week mandatory Student Induction Program at the start of Year 1, one mandatory industrial visit every semester per branch, a mandatory one-week workshop during the winter break after the 5th semester (professional/industry/entrepreneurial orientation), and at least one expert lecture per semester per branch by industry resource persons.",
+    "expected_page": [20, 25],
+    "expected_keywords": ["three-week", "industrial visit", "one-week", "winter break", "expert lecture"]
+  },
+  {
+    "id": "H08",
+    "category": "hard",
+    "question": "List the total credits for each semester from Semester I to Semester VIII and identify the highest-credit and lowest-credit semesters.",
+    "expected_answer": "Sem I: 18.5, Sem II: 23.5, Sem III: 27.5 (highest), Sem IV: 20.5, Sem V: 22, Sem VI: 17, Sem VII: 18, Sem VIII: 16 (lowest). Sum = 163 credits.",
+    "expected_page": [25, 26, 27],
+    "expected_keywords": ["18.5", "23.5", "27.5", "20.5", "22", "17", "18", "16"]
+  },
+  {
+    "id": "H09",
+    "category": "hard",
+    "question": "In Appendix II (Student Induction Program), what are the recommended hours for the three largest SIP modules, and what faculty-mentor and senior student-buddy ratios are specified?",
+    "expected_answer": "The three largest SIP modules are Physical Health and Related Activities (51 hours), Creative Practices (49 hours), and Literature/Literary Activities (30 hours). Ratios are 1 faculty mentor per about 20 students (1:20) and 1 senior student buddy per about 5 students.",
+    "expected_page": [151, 152, 153],
+    "expected_keywords": ["51", "49", "30", "20", "5"]
+  },
+  {
+    "id": "H10",
+    "category": "hard",
+    "question": "Compare PC210 Architectures for Management of Large Datasets and PC301 Programming with Large Datasets Lab in semester, credits, L-T-P, and big-data frameworks covered.",
+    "expected_answer": "PC210 (Sem IV, 3 credits, L:3 T:0 P:0) is a theory course covering relational DB limitations, MapReduce, Dataflow, Vertex-centric models, NoSQL, Apache Hadoop, Spark, Storm, Giraph, and Hive. PC301 (Sem V, 2.5 credits, L:1 T:0 P:3) is a hands-on lab using Python, R, MapReduce, Hadoop, and Spark to run descriptive stats, clustering, classification, and regression while measuring runtime scaling across cluster nodes.",
+    "expected_page": [96, 97, 103, 104],
+    "expected_keywords": ["pc210", "pc301", "2.5", "hadoop", "spark", "giraph", "hive"]
+  },
+  {
+    "id": "U01",
+    "category": "unanswerable",
+    "question": "What are the annual hostel fees and mess charges for first-year B.Tech AI&DS students?",
+    "expected_answer": "Not found in the provided document.",
+    "expected_page": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "U02",
+    "category": "unanswerable",
+    "question": "What is the average campus placement package and which top companies recruit AI&DS graduates?",
+    "expected_answer": "Not found in the provided document.",
+    "expected_page": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "U03",
+    "category": "unanswerable",
+    "question": "What is the name and weekly office hours of the faculty member teaching PC208 Machine Learning?",
+    "expected_answer": "Not found in the provided document.",
+    "expected_page": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "U04",
+    "category": "unanswerable",
+    "question": "What is the monetary attendance fine per missed lecture if a student drops below 75% attendance?",
+    "expected_answer": "Not found in the provided document.",
+    "expected_page": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "U05",
+    "category": "unanswerable",
+    "question": "What is the campus Wi-Fi bandwidth limit, SSID name, and student password reset policy?",
+    "expected_answer": "Not found in the provided document.",
+    "expected_page": [],
+    "expected_keywords": []
+  }
+]

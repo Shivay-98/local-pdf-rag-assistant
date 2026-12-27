@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated local vector & BM25 indexes (rebuilt via: python -m src.ingest)
+index/
+
+# Dynamically uploaded PDFs (kept local only)
+data/uploads/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
